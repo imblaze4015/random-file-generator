@@ -9,7 +9,7 @@ downloads = {
         "EpicInstaller-15.17.1.EXE",
         "OculusSetup.exe",
         "winrar-x64-600.EXE",
-        "Firefox Installer.exe"
+        "Firefox Installer.exe",
     ],
     "msi": [
         "node-v18.17.0-x64.msi",
@@ -21,7 +21,7 @@ downloads = {
         "Firefox Setup 117.0.msi",
         "putty-64bit-0.79-installer.MSI",
         "msys2-x86_64-20230526.msi",
-        "npp.8.5.6.Installer.x64.MSI"
+        "npp.8.5.6.Installer.x64.MSI",
     ],
     "dmg": [
         "Google Chrome.dmg",
@@ -33,7 +33,7 @@ downloads = {
         "TeamViewer.DMG",
         "Android File Transfer.dmg",
         "Visual Studio Code-darwin-universal.dmg",
-        "Docker.DMG"
+        "Docker.DMG",
     ],
     "pkg": [
         "xcode_14.3.1.pkg",
@@ -45,7 +45,7 @@ downloads = {
         "SophosInstall.pkg",
         "WebDriver-387.10.10.10.40.140.PKG",
         "EPSONPrinterDriver2.0.pkg",
-        "cisco_anyconnect-macos-4.10.05085.PKG"
+        "cisco_anyconnect-macos-4.10.05085.PKG",
     ],
     "apk": [
         "Messenger_v374.0.0.30.109_apkpure.apk",
@@ -57,7 +57,7 @@ downloads = {
         "netflix-8.87.0-build-9-50779.apk",
         "Google Maps_11.97.0301.apk",
         "uber-4.498.10003.APK",
-        "Amazon_Shopping_28.18.0.100.apk"
+        "Amazon_Shopping_28.18.0.100.apk",
     ],
     "deb": [
         "google-chrome-stable_current_amd64.deb",
@@ -69,7 +69,7 @@ downloads = {
         "teamviewer_15.44.4_amd64.deb",
         "wps-office_11.2.0.11708_amd64.DEB",
         "zoom_amd64.deb",
-        "dropbox_2023.04.12_amd64.deb"
+        "dropbox_2023.04.12_amd64.deb",
     ],
     "iso": [
         "ubuntu-22.04.3-desktop-amd64.iso",
@@ -81,7 +81,7 @@ downloads = {
         "rescue-cd-2.4.1.ISO",
         "systemrescue-10.01-amd64.iso",
         "kali-linux-2023.3-installer-amd64.ISO",
-        "HirensBootCDPE-x64-1.0.2.iso"
+        "HirensBootCDPE-x64-1.0.2.iso",
     ],
     "torrent": [
         "ubuntu-22.04.3-desktop-amd64.iso.torrent",
@@ -93,7 +93,7 @@ downloads = {
         "Call.of.Duty.Modern.Warfare.2019.TORRENT",
         "Windows 11 Pro 22H2.torrent",
         "Assassins.Creed.Valhalla-EMPRESS.torrent",
-        "Marvel.Movies.Collection.2010-2023.2160p.TORRENT"
+        "Marvel.Movies.Collection.2010-2023.2160p.TORRENT",
     ],
     "crdownload": [
         "firefox_installer.exe.crdownload",
@@ -105,7 +105,7 @@ downloads = {
         "Anaconda3-2023.09-0-Windows-x86_64.exe.CRDOWNLOAD",
         "7z2301-x64.exe.crdownload",
         "SteamSetup.exe.CRDOWNLOAD",
-        "winrar-x64-600.exe.crdownload"
+        "winrar-x64-600.exe.crdownload",
     ],
     "app": [
         "Google Chrome.APP",
@@ -117,8 +117,8 @@ downloads = {
         "Docker.APP",
         "Telegram.app",
         "VLC.APP",
-        "AppCleaner.app"
-    ]
+        "AppCleaner.app",
+    ],
 }
 
 personal_photos = {
@@ -132,7 +132,7 @@ personal_photos = {
         "graduation_cap_toss_2025.jpg",
         "car_show_classic_mustang.JPG",
         "golden_gate_bridge_fog.jpg",
-        "new_years_eve_fireworks_2026.JPG"
+        "new_years_eve_fireworks_2026.JPG",
     ],
     "jpeg": [
         "DSC_0023_fall_colors.JPEG",
@@ -144,7 +144,7 @@ personal_photos = {
         "concert_band_stage_lights.jpeg",
         "garden_roses_bloom_may.jpeg",
         "hikers_summit_rocky_mountain.JPEG",
-        "rustic_cabin_interior_fireplace.JPEG"
+        "rustic_cabin_interior_fireplace.JPEG",
     ],
     "png": [
         "screenshot_2025-06-05_workspace.PNG",
@@ -156,7 +156,7 @@ personal_photos = {
         "chart_revenue_q1_2025.png",
         "map_treasure_island_fantasy.png",
         "icon_set_social_media_48px.PNG",
-        "photo_edit_before_after_retouch.png"
+        "photo_edit_before_after_retouch.png",
     ],
     "gif": [
         "happy_dance_excited.gif",
@@ -168,7 +168,7 @@ personal_photos = {
         "thank_you_text_sparkle.gif",
         "explosion_meme_kaboom.GIF",
         "party_celebrate_confetti.gif",
-        "running_dog_chase_tail.gif"
+        "running_dog_chase_tail.gif",
     ],
     "bmp": [
         "old_photo_scan_1970s.BMP",
@@ -180,7 +180,7 @@ personal_photos = {
         "boot_splash_custom.bmp",
         "resource_bitmap_102.BMP",
         "test_pattern_color_bars.bmp",
-        "logo_raw_uncompressed.BMP"
+        "logo_raw_uncompressed.BMP",
     ],
     "tiff": [
         "scan_document_300dpi_legal.TIFF",
@@ -192,7 +192,7 @@ personal_photos = {
         "architectural_blueprint_skyscraper.tiff",
         "film_negative_scan_35mm.tiff",
         "magazine_ad_final_proof.TIFF",
-        "legal_document_image_signed.TIFF"
+        "legal_document_image_signed.TIFF",
     ],
     "raw": [
         "studio_portrait_session_2025_05.RAW",
@@ -204,7 +204,7 @@ personal_photos = {
         "macro_insect_flower_bee.RAW",
         "fashion_runway_model_red.raw",
         "still_life_fruit_bowl_pears.RAW",
-        "architecture_cathedral_gothic.raw"
+        "architecture_cathedral_gothic.raw",
     ],
     "cr2": [
         "IMG_9823.CR2",
@@ -216,7 +216,7 @@ personal_photos = {
         "group_photo_family_reunion_2025.CR2",
         "milky_way_night_landscape.CR2",
         "real_estate_interior_modern.CR2",
-        "product_photography_watch_black.CR2"
+        "product_photography_watch_black.CR2",
     ],
     "nef": [
         "DSC_4567.NEF",
@@ -228,7 +228,7 @@ personal_photos = {
         "food_styling_tapas_spread.NEF",
         "street_photography_candid_nyc.NEF",
         "silhouette_sunset_couple.NEF",
-        "snowboard_jump_air.NEF"
+        "snowboard_jump_air.NEF",
     ],
     "orf": [
         "olympus_omd_em1_travel_street.ORF",
@@ -240,8 +240,8 @@ personal_photos = {
         "market_scene_colors_spices.ORF",
         "astro_star_trail_2hours.ORF",
         "insect_butterfly_wing_macro.ORF",
-        "portrait_with_softbox_rembrandt.ORF"
-    ]
+        "portrait_with_softbox_rembrandt.ORF",
+    ],
 }
 
 text_documents = {
@@ -255,7 +255,7 @@ text_documents = {
         "error_log_apache.txt",
         "story_draft_chapter1_v2.TXT",
         "passcodes_backup.txt",
-        "workout_plan_push_pull_legs.TXT"
+        "workout_plan_push_pull_legs.TXT",
     ],
     "doc": [
         "Cover_Letter_John_Doe_Google.doc",
@@ -267,7 +267,7 @@ text_documents = {
         "Project_Proposal_AI_Chatbot.doc",
         "Meeting_Agenda_Q3_2025.DOC",
         "User_Manual_Draft_v0.5.doc",
-        "Thesis_Introduction_PhD.doc"
+        "Thesis_Introduction_PhD.doc",
     ],
     "docx": [
         "Monthly_Report_June_2025_final.DOCX",
@@ -279,7 +279,7 @@ text_documents = {
         "Newsletter_May_2025.docx",
         "SOP_Safety_Operations.DOCX",
         "Strategic_Plan_2025-2028.docx",
-        "Training_Material_Onboarding_v2.DOCX"
+        "Training_Material_Onboarding_v2.DOCX",
     ],
     "odt": [
         "Letter_to_Mom_Holiday.odt",
@@ -291,7 +291,7 @@ text_documents = {
         "Lesson_Plan_History_WW2.ODT",
         "Club_Membership_List_2025.odt",
         "Recipe_Collection_Italian.odt",
-        "Travel_Itinerary_Europe_Summer2025.ODT"
+        "Travel_Itinerary_Europe_Summer2025.ODT",
     ],
     "rtf": [
         "Invoice_Template_Generic.RTF",
@@ -303,7 +303,7 @@ text_documents = {
         "Press_Release_Draft_ProductX.rtf",
         "Medical_Form_Patient_Consent.rtf",
         "Menu_Restaurant_Summer.RTF",
-        "Thank_You_Card_Template.rtf"
+        "Thank_You_Card_Template.rtf",
     ],
     "md": [
         "README.MD",
@@ -315,7 +315,7 @@ text_documents = {
         "architecture_decision_record_2025-06.MD",
         "meeting_notes_2025-06-05.md",
         "coding_standards_python.MD",
-        "bug_report_template.md"
+        "bug_report_template.md",
     ],
     "log": [
         "server_20250605_access.LOG",
@@ -327,7 +327,7 @@ text_documents = {
         "system_update_2025-06-05.log",
         "application_2025-06-05_error.LOG",
         "security_audit_2025_q2.log",
-        "slow_query_2025-06-05_mysql.LOG"
+        "slow_query_2025-06-05_mysql.LOG",
     ],
     "tex": [
         "main.tex",
@@ -339,7 +339,7 @@ text_documents = {
         "cover_letter_academic.tex",
         "math_notes_linear_algebra.tex",
         "homework_solutions_week5.TEX",
-        "conference_paper_ML2025.TEX"
+        "conference_paper_ML2025.TEX",
     ],
     "wpd": [
         "Manuscript_Version_Final.wpd",
@@ -351,7 +351,7 @@ text_documents = {
         "Notes_Meeting_1999_ProjectX.wpd",
         "Script_Play_One_Act.WPD",
         "Newsletter_Summer_2005.wpd",
-        "Dissertation_Draft_Chapter1.wpd"
+        "Dissertation_Draft_Chapter1.wpd",
     ],
     "pages": [
         "Resume_Jane_Smith_2025.pages",
@@ -363,8 +363,8 @@ text_documents = {
         "Party_Invitation_Birthday.pages",
         "Lab_Report_Biology_Cells.pages",
         "Certificate_Template_Award.PAGES",
-        "Business_Card_Design_Freelance.PAGES"
-    ]
+        "Business_Card_Design_Freelance.PAGES",
+    ],
 }
 financial_spreadsheet_data = {
     "xls": [
@@ -377,7 +377,7 @@ financial_spreadsheet_data = {
         "Depreciation_Schedule_FY2025.XLS",
         "Loan_Amortization_30yr_fixed.xls",
         "Product_Catalog_2025_rev3.XLS",
-        "Warehouse_Stock_June_2025.xls"
+        "Warehouse_Stock_June_2025.xls",
     ],
     "xlsx": [
         "Annual_Financial_Report_2025_Final.xlsx",
@@ -389,7 +389,7 @@ financial_spreadsheet_data = {
         "Payroll_Summary_June_2025.xlsx",
         "Sales_Forecast_2025_Q3.XLSX",
         "Investment_Portfolio_2025_Q2.xlsx",
-        "Break_Even_Analysis_Startup.XLSX"
+        "Break_Even_Analysis_Startup.XLSX",
     ],
     "csv": [
         "customer_database_export_2025-06-05.CSV",
@@ -401,7 +401,7 @@ financial_spreadsheet_data = {
         "mailing_list_newsletter_june.csv",
         "website_traffic_2025_06_05.CSV",
         "product_feed_google_merchant.csv",
-        "Book_Metadata_ISBN.CSV"
+        "Book_Metadata_ISBN.CSV",
     ],
     "ods": [
         "Personal_Budget_2025.ods",
@@ -413,7 +413,7 @@ financial_spreadsheet_data = {
         "Mileage_Log_2025.ods",
         "Meal_Planner_June_Week24.ODS",
         "Energy_Consumption_2025.ods",
-        "Blood_Pressure_Log_2025.ODS"
+        "Blood_Pressure_Log_2025.ODS",
     ],
     "numbers": [
         "Family_Budget_Tracker_2025.numbers",
@@ -425,7 +425,7 @@ financial_spreadsheet_data = {
         "Rental_Property_Cashflow_123_Main.NUMBERS",
         "Car_Maintenance_Log_Honda_Civic.numbers",
         "Wedding_Guest_List_2025.NUMBERS",
-        "Retirement_Analysis_2055.numbers"
+        "Retirement_Analysis_2055.numbers",
     ],
     "xlsm": [
         "Financial_Model_Macro_v4.XLSM",
@@ -437,7 +437,7 @@ financial_spreadsheet_data = {
         "HR_Leave_Tracker_2025.XLSM",
         "Budget_Template_Macro_v2.xlsm",
         "Inventory_Management_System.XLSM",
-        "Currency_Converter_Live.XLSM"
+        "Currency_Converter_Live.XLSM",
     ],
     "tsv": [
         "gene_expression_data_2025.TSV",
@@ -449,7 +449,7 @@ financial_spreadsheet_data = {
         "Chemical_Elements_periodic.TSV",
         "census_2020_cleaned.tsv",
         "Movie_Ratings_IMDB.TSV",
-        "product_reviews_amazon.tsv"
+        "product_reviews_amazon.tsv",
     ],
     "dif": [
         "visicalc_sheet_1985.DIF",
@@ -461,7 +461,7 @@ financial_spreadsheet_data = {
         "Archive_Balance_FY1993.dif",
         "Invoice_Backup_1994.DIF",
         "Payables_1995_Q1.dif",
-        "Quarterly_Profit_80s_Company.DIF"
+        "Quarterly_Profit_80s_Company.DIF",
     ],
     "slk": [
         "Symbolic_Link_Data_legacy.SLK",
@@ -473,7 +473,7 @@ financial_spreadsheet_data = {
         "Tax_Worksheet_1993.SLK",
         "Old_Database_Extract_client.slk",
         "Text_To_Columns_test.SLK",
-        "Import_Test_file.SLK"
+        "Import_Test_file.SLK",
     ],
     "qpw": [
         "Quattro_Pro_Budget_1997.QPW",
@@ -485,8 +485,8 @@ financial_spreadsheet_data = {
         "Personal_Wealth_1998.QPW",
         "Stock_Portfolio_1998.qpw",
         "Mortgage_Analysis_1999.QPW",
-        "College_Fund_1995.qpw"
-    ]
+        "College_Fund_1995.qpw",
+    ],
 }
 video_media = {
     "mp4": [
@@ -499,7 +499,7 @@ video_media = {
         "Product Review-Tech Gadget.MP4",
         "Short Film Indie 2025.mp4",
         "Concert Clip Rock Live.MP4",
-        "Fitness Workout Routine_LegDay.mp4"
+        "Fitness Workout Routine_LegDay.mp4",
     ],
     "mov": [
         "Screen Recording Demo 2025-06-05.mov",
@@ -511,7 +511,7 @@ video_media = {
         "Green Screen Test Alpha.mov",
         "Recorded Meeting Zoom 2025-06-05.MOV",
         "Time Lapse Construction 1 month.mov",
-        "Slow Motion Falling Water.MOV"
+        "Slow Motion Falling Water.MOV",
     ],
     "avi": [
         "Old Home Video 2001 Family.AVI",
@@ -523,7 +523,7 @@ video_media = {
         "Raw Capture Uncompressed RGB.AVI",
         "DVD Rip Movie Inception.avi",
         "Gameplay Recording Raw Fraps.AVI",
-        "Vintage Media 1999.AVI"
+        "Vintage Media 1999.AVI",
     ],
     "mkv": [
         "Movie Night 1080p BRRip.mkv",
@@ -535,7 +535,7 @@ video_media = {
         "Tutorial Course-Python Advanced.mkv",
         "Webinar Recorded AI 2025.MKV",
         "Home Theater Demo Dolby Atmos.mkv",
-        "Backup Film 8mm Transfer.MKV"
+        "Backup Film 8mm Transfer.MKV",
     ],
     "wmv": [
         "Windows Movie Maker Project 2009.WMV",
@@ -547,7 +547,7 @@ video_media = {
         "Screen Capture Small Resolution.WMV",
         "Email Attachment Video Truncated.wmv",
         "Compressed Home Movie Christmas.WMV",
-        "Web Cam Test Logitech.wmv"
+        "Web Cam Test Logitech.wmv",
     ],
     "flv": [
         "Flash Intro Animation 2007.flv",
@@ -559,7 +559,7 @@ video_media = {
         "Music Video Early YouTube.flv",
         "Interactive CD-ROM Video 1999.FLV",
         "Flash Site Loop Background.flv",
-        "Podcast Video Archive 2008.FLV"
+        "Podcast Video Archive 2008.FLV",
     ],
     "webm": [
         "Screen Recording Chrome 2025-06-05.webm",
@@ -571,7 +571,7 @@ video_media = {
         "Web Cam Fun Filter.webm",
         "GIF Alternative Loop.WEBM",
         "Product 360 View Shoes.webm",
-        "Social Media Sticker Animated.WEBM"
+        "Social Media Sticker Animated.WEBM",
     ],
     "m4v": [
         "iTunes Movie Purchase Avengers.M4V",
@@ -583,7 +583,7 @@ video_media = {
         "Podcast Video Episode 42.M4V",
         "Keynote Exported Video.m4v",
         "FaceTime Recording Call 2025-06-05.M4V",
-        "Adobe Premiere Output Preset.M4V"
+        "Adobe Premiere Output Preset.M4V",
     ],
     "3gp": [
         "Old Mobile Video 2005 Nokia.3gp",
@@ -595,7 +595,7 @@ video_media = {
         "Tiny Clip Test 10sec.3gp",
         "Voicemail Video 2010.3GP",
         "Security Cam Old 2011.3gp",
-        "Baby First Walk Phone 2005.3GP"
+        "Baby First Walk Phone 2005.3GP",
     ],
     "mpg": [
         "VCD Movie Infernal Affairs.MPG",
@@ -607,8 +607,8 @@ video_media = {
         "Archive Video 1998 Wedding.MPG",
         "School Project History WW2.mpg",
         "Sports Highlight 2002 World Cup.MPG",
-        "Demo Reel 2005.mpg"
-    ]
+        "Demo Reel 2005.mpg",
+    ],
 }
 
 compressed_archives = {
@@ -622,7 +622,7 @@ compressed_archives = {
         "Fonts Collection 500.zip",
         "Dataset Kaggle Titanic.ZIP",
         "Software Portable Firefox.zip",
-        "Music Album 2025 FLAC.ZIP"
+        "Music Album 2025 FLAC.ZIP",
     ],
     "rar": [
         "Movies Pack Part1 1080p.RAR",
@@ -634,7 +634,7 @@ compressed_archives = {
         "Large Video Split Part01.RAR",
         "WinRAR Test Archive.rar",
         "Old Documents Password Protected.RAR",
-        "Apps Portable Collection.rar"
+        "Apps Portable Collection.rar",
     ],
     "7z": [
         "Backup 2025-06-05 Full System.7z",
@@ -646,7 +646,7 @@ compressed_archives = {
         "Massive Archive 4TB.7z",
         "Database Dump 2025-06-05.7Z",
         "Project Assets Game Dev.7z",
-        "Tutorial Data Files.7Z"
+        "Tutorial Data Files.7Z",
     ],
     "tar": [
         "Archive Large Folder 2025.tar",
@@ -658,7 +658,7 @@ compressed_archives = {
         "Docker Images Export.tar",
         "Backup Website 2025-06-05.TAR",
         "Research Data 2025.tar",
-        "Documents Old 2019.TAR"
+        "Documents Old 2019.TAR",
     ],
     "gz": [
         "backup.sql.gz",
@@ -670,7 +670,7 @@ compressed_archives = {
         "large_binary.bin.gz",
         "database_dump_2025-06-05.sql.GZ",
         "source_code.git.gz",
-        "textfile.txt.GZ"
+        "textfile.txt.GZ",
     ],
     "bz2": [
         "archive.tar.bz2",
@@ -682,7 +682,7 @@ compressed_archives = {
         "text_file.txt.BZ2",
         "binary_package_linux.BZ2",
         "system_backup_2024.bz2",
-        "documentation.pdf.BZ2"
+        "documentation.pdf.BZ2",
     ],
     "xz": [
         "disk_image_sda.xz",
@@ -694,7 +694,7 @@ compressed_archives = {
         "firmware.bin.xz",
         "large_dataset.csv.XZ",
         "backup_lvm.img.xz",
-        "squashfs.img.XZ"
+        "squashfs.img.XZ",
     ],
     "lz": [
         "compressed_log.lz",
@@ -706,7 +706,7 @@ compressed_archives = {
         "ramdisk.img.lz",
         "boot_image.LZ",
         "test.bin.lz",
-        "system_state.LZ"
+        "system_state.LZ",
     ],
     "arj": [
         "Old Archive 1995 Documents.ARJ",
@@ -718,7 +718,7 @@ compressed_archives = {
         "Program Files Backup 1998.ARJ",
         "Documents 1998 Taxes.arj",
         "Driver Backup Win98.ARJ",
-        "Transfer Archive 2000.arj"
+        "Transfer Archive 2000.arj",
     ],
     "cab": [
         "Windows Update KB5021234.CAB",
@@ -730,8 +730,8 @@ compressed_archives = {
         "Device Manager Driver.CAB",
         "Hotfix Win11 2025-06.cab",
         "SP1 Windows 7.CAB",
-        "Language Pack French.cab"
-    ]
+        "Language Pack French.cab",
+    ],
 }
 
 audio_music = {
@@ -745,7 +745,7 @@ audio_music = {
         "Beat Instrumental Trap 2025.mp3",
         "Voice Memo 20250605 Note.MP3",
         "Meditation Guide 10min.mp3",
-        "Live Concert Recording 2025.MP3"
+        "Live Concert Recording 2025.MP3",
     ],
     "wav": [
         "Recording Studio Session Dry.WAV",
@@ -757,7 +757,7 @@ audio_music = {
         "Mixdown Final v2.WAV",
         "Loop Drum Beat 120bpm.wav",
         "Nature Rain Ambient 10min.WAV",
-        "System Sound Startup Old.wav"
+        "System Sound Startup Old.wav",
     ],
     "flac": [
         "Album Lossless 2024 HiRes.FLAC",
@@ -769,7 +769,7 @@ audio_music = {
         "Remastered Best Of 2025.FLAC",
         "Demo Track Band Unreleased.flac",
         "Studio Master 2025.FLAC",
-        "Audiobook Full Unabridged.flac"
+        "Audiobook Full Unabridged.flac",
     ],
     "aac": [
         "iTunes Purchase Song 2025.aac",
@@ -781,7 +781,7 @@ audio_music = {
         "Ad Audio Spot 30sec.aac",
         "Game Soundtrack Loop.AAC",
         "Music Stream 128kbps.aac",
-        "Audiobook Encoded Chapter.AAC"
+        "Audiobook Encoded Chapter.AAC",
     ],
     "ogg": [
         "Game Background Music Level1.ogg",
@@ -793,7 +793,7 @@ audio_music = {
         "UI Click Button.ogg",
         "Explosion Effect Large.OGG",
         "Music Loop Title Screen.ogg",
-        "Speech Synthesis TTS.OGG"
+        "Speech Synthesis TTS.OGG",
     ],
     "wma": [
         "Windows Media Audio Sample 128.WMA",
@@ -805,7 +805,7 @@ audio_music = {
         "Sound Effect Arcade 8bit.WMA",
         "Recorded Radio 2025-06-05.wma",
         "Podcast Old 2006.WMA",
-        "System Alert Critical.WMA"
+        "System Alert Critical.WMA",
     ],
     "m4a": [
         "Recorded Voice Memo 2025-06-05.m4a",
@@ -817,7 +817,7 @@ audio_music = {
         "Interview Phone Call.m4a",
         "Podcast Ep 76.M4A",
         "Audio Note Meeting.m4a",
-        "Sound Clip Trimmed.M4A"
+        "Sound Clip Trimmed.M4A",
     ],
     "aiff": [
         "Pro Tools Session 2025.aiff",
@@ -829,7 +829,7 @@ audio_music = {
         "Choir Recording Cathedral.aiff",
         "Ambience Room Tone.AIFF",
         "Remix Stems Pack.aiff",
-        "Sound Design Element Riser.AIFF"
+        "Sound Design Element Riser.AIFF",
     ],
     "opus": [
         "Voice Chat Recording 2025-06-05.opus",
@@ -841,7 +841,7 @@ audio_music = {
         "Conference Call Recorded.opus",
         "Singing Performance Cover.OPUS",
         "Commentary Video 2025.opus",
-        "Interview Remote Connection.OPUS"
+        "Interview Remote Connection.OPUS",
     ],
     "mid": [
         "Piano Song Original.MID",
@@ -853,8 +853,8 @@ audio_music = {
         "Karaoke Backing My Way.MID",
         "Demo Melody Catchy.mid",
         "Bass Line Funky.MID",
-        "MIDI Controller Recording 2025.mid"
-    ]
+        "MIDI Controller Recording 2025.mid",
+    ],
 }
 
 work_school_projects = {
@@ -868,7 +868,7 @@ work_school_projects = {
         "Marketing Strategy 2025.ppt",
         "Book Report Template The Hobbit.PPT",
         "Project Update Alpha Phase.ppt",
-        "Game Design Concept RPG.PPT"
+        "Game Design Concept RPG.PPT",
     ],
     "pptx": [
         "Quarterly Review Q2 2025 Final.pptx",
@@ -880,7 +880,7 @@ work_school_projects = {
         "Product Launch Plan 2025 Q3.pptx",
         "Lesson Plan Math Algebra.PPTX",
         "Conference Presentation AI.pptx",
-        "Workshop Design Thinking 2025.PPTX"
+        "Workshop Design Thinking 2025.PPTX",
     ],
     "key": [
         "Keynote WWDC 2023 Preview.key",
@@ -892,7 +892,7 @@ work_school_projects = {
         "Workshop Animation Principles.key",
         "Annual Report Visual 2024.KEY",
         "Team Offsite Presentation 2025.key",
-        "School Project Key History.KEY"
+        "School Project Key History.KEY",
     ],
     "odp": [
         "Presentation Linux Intro 2025.odp",
@@ -904,7 +904,7 @@ work_school_projects = {
         "Workshop ODP Basics 2025.odp",
         "Lecture Geography World.ODP",
         "Campaign Proposal Green.odp",
-        "Team Building Activity 2025.ODP"
+        "Team Building Activity 2025.ODP",
     ],
     "sldprt": [
         "Bracket Final v2.SLDPRT",
@@ -916,7 +916,7 @@ work_school_projects = {
         "Turbine Blade v3.SLDPRT",
         "Bracket Mount Large.sldprt",
         "Custom Screw M3.SLDPRT",
-        "Phone Stand Adjustable.sldprt"
+        "Phone Stand Adjustable.sldprt",
     ],
     "skp": [
         "House Model v2 Full.skp",
@@ -928,7 +928,7 @@ work_school_projects = {
         "Urban Plaza Concept.skp",
         "Bridge Concept Suspension.SKP",
         "Deck Blueprint 2025.skp",
-        "Statue Model Lion.SKP"
+        "Statue Model Lion.SKP",
     ],
     "prproj": [
         "YouTube Edit Vlog 2025.prproj",
@@ -940,7 +940,7 @@ work_school_projects = {
         "Tutorial Video Series Ep01.prproj",
         "Social Media Reel 2025.PRPROJ",
         "Event Highlight 2025.prproj",
-        "Travel Vlog Montage 2025.PRPROJ"
+        "Travel Vlog Montage 2025.PRPROJ",
     ],
     "aep": [
         "Motion Graphics Intro 2025.aep",
@@ -952,7 +952,7 @@ work_school_projects = {
         "Explainer Video Product.aep",
         "HUD Elements Pack.AEP",
         "Particle Background Abstract.aep",
-        "Corporate Showreel 2025.AEP"
+        "Corporate Showreel 2025.AEP",
     ],
     "blend": [
         "Character Model Rigged 2025.blend",
@@ -964,7 +964,7 @@ work_school_projects = {
         "Game Asset Prop Crate.blend",
         "Sculpt Creature Dragon.BLEND",
         "Car Model Sedan.blend",
-        "Environment Concept Forest.BLEND"
+        "Environment Concept Forest.BLEND",
     ],
     "max": [
         "Archviz Apartment 2025.max",
@@ -976,8 +976,8 @@ work_school_projects = {
         "Product Design Headphones.max",
         "Texture Baking Low Poly.MAX",
         "Lighting Study Night.max",
-        "Creature Animation Idle.MAX"
-    ]
+        "Creature Animation Idle.MAX",
+    ],
 }
 
 official_pdfs_ebooks = {
@@ -991,7 +991,7 @@ official_pdfs_ebooks = {
         "Tax Form 1040 2025.pdf",
         "Brochure Travel Greece.PDF",
         "E-Ticket Flight JFK LHR.pdf",
-        "Software Documentation API.PDF"
+        "Software Documentation API.PDF",
     ],
     "epub": [
         "Novel The Great Adventure 2025.epub",
@@ -1003,7 +1003,7 @@ official_pdfs_ebooks = {
         "Historical Fiction War Novel.epub",
         "Biography Steve Jobs 2025.EPUB",
         "Poetry Collection Modern.epub",
-        "Travel Diary Japan 2025.EPUB"
+        "Travel Diary Japan 2025.EPUB",
     ],
     "mobi": [
         "Kindle Book Bestseller Thriller.mobi",
@@ -1015,7 +1015,7 @@ official_pdfs_ebooks = {
         "Thriller Psychological 2025.mobi",
         "DIY Home Improvement Guide.MOBI",
         "Astronomy Guide Beginners.mobi",
-        "Political Memoir 2025.MOBI"
+        "Political Memoir 2025.MOBI",
     ],
     "azw": [
         "Amazon eBook Exclusive 2025.azw",
@@ -1027,7 +1027,7 @@ official_pdfs_ebooks = {
         "History World War2 2025.azw",
         "Sci Fi Best 2025.AZW",
         "Personal Finance Money.azw",
-        "Parenting Guide Newborn.AZW"
+        "Parenting Guide Newborn.AZW",
     ],
     "azw3": [
         "Enhanced eBook Format 2025.azw3",
@@ -1039,7 +1039,7 @@ official_pdfs_ebooks = {
         "Reference Dictionary 2025.azw3",
         "Art History Renaissance.AZW3",
         "Photography Manual DSLR.azw3",
-        "Music Theory Basics.AZW3"
+        "Music Theory Basics.AZW3",
     ],
     "fb2": [
         "Russian Novel Dostoevsky.fb2",
@@ -1051,7 +1051,7 @@ official_pdfs_ebooks = {
         "Adventure Tale Island.fb2",
         "Biography Short Einstein.FB2",
         "Detective Mystery 2025.fb2",
-        "Children Stories Bedtime.FB2"
+        "Children Stories Bedtime.FB2",
     ],
     "cbr": [
         "Comic Marvel Avengers 2025.cbr",
@@ -1063,7 +1063,7 @@ official_pdfs_ebooks = {
         "Cartoon Collection Garfield.cbr",
         "Classic Peanuts 1950s.CBR",
         "XMen 1990s Jim Lee.cbr",
-        "Archie Comics Double Digest.CBR"
+        "Archie Comics Double Digest.CBR",
     ],
     "cbz": [
         "Webcomic Chapter1 2025.cbz",
@@ -1075,7 +1075,7 @@ official_pdfs_ebooks = {
         "Superhero Fan Comic Issue5.cbz",
         "Illustration Collection 2025.CBZ",
         "Photo Story Travel.cbz",
-        "Sketchbook Scans 2025.CBZ"
+        "Sketchbook Scans 2025.CBZ",
     ],
     "djvu": [
         "Scanned Book Old 1800s.djvu",
@@ -1087,7 +1087,7 @@ official_pdfs_ebooks = {
         "Technical Report 1970.djvu",
         "Journal Article 2025.DJVU",
         "Archive Document 1900.djvu",
-        "Map Historical 1850.DJVU"
+        "Map Historical 1850.DJVU",
     ],
     "lit": [
         "Microsoft Reader eBook 2000.lit",
@@ -1099,8 +1099,8 @@ official_pdfs_ebooks = {
         "Romance Novel 1998.lit",
         "Self Help Old 1997.LIT",
         "Finance Book 1999.lit",
-        "Children Tales Brothers Grimm.LIT"
-    ]
+        "Children Tales Brothers Grimm.LIT",
+    ],
 }
 
 design_creative_assets = {
@@ -1114,7 +1114,7 @@ design_creative_assets = {
         "Flyer Promotion Sale Summer.psd",
         "Album Cover Art 2025.PSD",
         "Tshirt Design Merch.psd",
-        "Brochure Tri-Fold 2025.PSD"
+        "Brochure Tri-Fold 2025.PSD",
     ],
     "ai": [
         "Logo Company Vector 2025.ai",
@@ -1126,7 +1126,7 @@ design_creative_assets = {
         "Mascot Design Dragon.ai",
         "Pattern Background Geometric.AI",
         "Map Illustration City.ai",
-        "Package Label Product.AI"
+        "Package Label Product.AI",
     ],
     "svg": [
         "Icon Home 2025.svg",
@@ -1138,7 +1138,7 @@ design_creative_assets = {
         "Social Media Icon Pack.svg",
         "Background Pattern Dots.SVG",
         "Loading Animation Spinner.svg",
-        "Typography Quote 2025.SVG"
+        "Typography Quote 2025.SVG",
     ],
     "eps": [
         "Logo Print HighRes CMYK.eps",
@@ -1150,7 +1150,7 @@ design_creative_assets = {
         "Brochure Design 2025.eps",
         "Sticker Cutout Kiss Cut.EPS",
         "Magazine Ad Full Page.eps",
-        "Merchandise Graphic Hat.EPS"
+        "Merchandise Graphic Hat.EPS",
     ],
     "cdr": [
         "Corel Draw Brochure 2025.cdr",
@@ -1162,7 +1162,7 @@ design_creative_assets = {
         "Vehicle Wrap Full.cdr",
         "Banner Trade Show 2025.CDR",
         "Art Illustration Digital.cdr",
-        "Packaging Dieline Box.CDR"
+        "Packaging Dieline Box.CDR",
     ],
     "sketch": [
         "App Screen iOS 2025.sketch",
@@ -1174,7 +1174,7 @@ design_creative_assets = {
         "Style Guide Brand.sketch",
         "Landing Page Concept.SKETCH",
         "Dashboard Design 2025.sketch",
-        "Component Symbols 2025.SKETCH"
+        "Component Symbols 2025.SKETCH",
     ],
     "xd": [
         "Mobile App Prototype 2025.xd",
@@ -1186,7 +1186,7 @@ design_creative_assets = {
         "Onboarding Screens App.xd",
         "Tablet App Design.XD",
         "Portfolio Concept 2025.xd",
-        "Landing Page Animated.XD"
+        "Landing Page Animated.XD",
     ],
     "fig": [
         "Figma Design File 2025.fig",
@@ -1198,7 +1198,7 @@ design_creative_assets = {
         "Icon Grid 24px.fig",
         "Prototyping Page Home.FIG",
         "Wireframe Final 2025.fig",
-        "Branding Presentation 2025.FIG"
+        "Branding Presentation 2025.FIG",
     ],
     "afdesign": [
         "Logo Vector 2025.afdesign",
@@ -1210,7 +1210,7 @@ design_creative_assets = {
         "Typography Art Poster.afdesign",
         "Infographic 2025.AFDESIGN",
         "Map Custom 2025.afdesign",
-        "Tshirt Graphics 2025.AFDESIGN"
+        "Tshirt Graphics 2025.AFDESIGN",
     ],
     "idml": [
         "Magazine Layout Final 2025.idml",
@@ -1222,11 +1222,11 @@ design_creative_assets = {
         "Flyer 2-Sided Event.idml",
         "Poster Campaign 2025.IDML",
         "Book Cover 2025.idml",
-        "Manual Print 2025.IDML"
-    ]
+        "Manual Print 2025.IDML",
+    ],
 }
 
-dict_list = [
+list_of_categories = [
     downloads,
     personal_photos,
     text_documents,
@@ -1236,5 +1236,5 @@ dict_list = [
     audio_music,
     work_school_projects,
     official_pdfs_ebooks,
-    design_creative_assets
+    design_creative_assets,
 ]
