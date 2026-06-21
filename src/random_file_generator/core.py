@@ -1,6 +1,5 @@
 import random
 from pathlib import Path
-from mock_data import list_of_categories
 
 
 def create_directory_path(path_name: str) -> Path:

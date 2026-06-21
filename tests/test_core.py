@@ -56,7 +56,9 @@ class TestCreateDirectoryPath:
     @pytest.mark.parametrize(
         "bad_input", [123, 12.3, ["folder"], {"name": "dictionary"}, True, None]
     )
-    def test_create_directory_invalid_types_raises_error(self, mock_current_dir, bad_input):
+    def test_create_directory_invalid_types_raises_error(
+        self, mock_current_dir, bad_input
+    ):
 
         with pytest.raises(TypeError) as exc_info:
             core.create_directory_path(bad_input)
@@ -64,3 +66,40 @@ class TestCreateDirectoryPath:
         expected_type = type(bad_input).__name__
 
         assert str(exc_info.value) == f"Expected a string, but received {expected_type}"
+
+
+class TestGenerateRandomFileName:
+    @pytest.fixture
+    def mock_list_of_categories(self):
+
+        mock_download = {
+            "exe": ["ChromeSetup.EXE", "vlc-3.0.18-win64.exe"],
+            "msi": ["node-v18.17.0-x64.msi", "Git-2.42.0-64-bit.MSI"],
+        }
+
+        mock_personal_photo = {
+            "jpg": ["IMG_4567_family_beach_vacation.jpg", "wedding_dance_001.JPG"],
+            "png": [
+                "screenshot_2025-06-05_workspace.PNG",
+                "logo_transparent_bg_2000px.png",
+            ],
+        }
+
+        return [mock_download, mock_personal_photo]
+
+    def test_generate_random_file_name_success(self, mock_list_of_categories):
+
+        generated_file_name = core.generate_random_file_name(mock_list_of_categories)
+
+        exptected_output_names = [
+            "ChromeSetup.EXE",
+            "vlc-3.0.18-win64.exe",
+            "node-v18.17.0-x64.msi",
+            "Git-2.42.0-64-bit.MSI",
+            "IMG_4567_family_beach_vacation.jpg",
+            "wedding_dance_001.JPG",
+            "screenshot_2025-06-05_workspace.PNG",
+            "logo_transparent_bg_2000px.png",
+        ]
+
+        assert generated_file_name in exptected_output_names
