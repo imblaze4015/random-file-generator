@@ -1,6 +1,8 @@
 import random
 from pathlib import Path
 
+from .mock_data import list_of_categories
+
 
 def create_directory_path(path_name: str) -> Path:
 
@@ -31,6 +33,22 @@ def generate_random_file_name(list_of_categories: list) -> str:
     return random_file_name
 
 
-def create_random_file(number_of_file_to_create: int):
+def create_random_file(path_name, number_of_file):
 
-    pass
+    target_directory = create_directory_path(path_name)
+
+    for file_to_create in range(number_of_file):
+        duplicate_count = 1
+        file_to_create = generate_random_file_name(list_of_categories)
+
+        created_file = target_directory / file_to_create
+        created_file_name = created_file.stem
+        created_file_ext = created_file.suffix
+
+        while created_file.exists():
+            new_file_name = f"{created_file_name}_{duplicate_count}{created_file_ext}"
+            created_file = created_file.with_name(new_file_name)
+
+            duplicate_count += 1
+
+        created_file.touch()
