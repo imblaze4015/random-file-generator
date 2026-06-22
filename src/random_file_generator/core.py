@@ -33,7 +33,7 @@ def generate_random_file_name(list_of_categories: list) -> str:
     return random_file_name
 
 
-def create_random_file(path_name, number_of_file):
+def create_random_file(path_name: str, number_of_file: int) -> None:
 
     target_directory = create_directory_path(path_name)
 
