@@ -33,8 +33,10 @@ def generate_random_file_name(list_of_categories: list) -> str:
     return random_file_name
 
 
-def create_random_file(path_name: str, number_of_file: int, dry_run: bool = False) -> None:
-    
+def create_random_file(
+    path_name: str, number_of_file: int, dry_run: bool = False
+) -> None:
+
     simulated_files = []
 
     target_directory = create_directory_path(path_name)
@@ -52,13 +54,12 @@ def create_random_file(path_name: str, number_of_file: int, dry_run: bool = Fals
             created_file = created_file.with_name(new_file_name)
 
             duplicate_count += 1
-            
+
         simulated_files.append(created_file)
-        
+
         if dry_run:
             print(f"Simulated file: {created_file.parent.name}/{created_file.name}")
-        
-        else:
 
+        else:
             created_file.touch()
             print(f"Created: {created_file.parent.name}/{created_file.name}")
