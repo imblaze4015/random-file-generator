@@ -4,7 +4,7 @@ from pathlib import Path
 from .mock_data import list_of_categories
 
 
-def create_directory_path(path_name: str) -> Path:
+def create_directory_path(path_name: str, dry_run: bool = False) -> Path:
 
     if not isinstance(path_name, str):
         raise TypeError(f"Expected a string, but received {type(path_name).__name__}")
@@ -19,6 +19,10 @@ def create_directory_path(path_name: str) -> Path:
 
     current_dir = Path.cwd()
     target_dir = current_dir / path_name
+
+    if dry_run:
+        return target_dir
+
     target_dir.mkdir(exist_ok=True, parents=True)
 
     return target_dir
@@ -37,9 +41,12 @@ def create_random_file(
     path_name: str, number_of_file: int, dry_run: bool = False
 ) -> None:
 
+    if number_of_file < 0:
+        raise ValueError("Number of files cannot be negative")
+    
     simulated_files = []
 
-    target_directory = create_directory_path(path_name)
+    target_directory = create_directory_path(path_name, dry_run=dry_run)
 
     for file_to_create in range(number_of_file):
         duplicate_count = 1

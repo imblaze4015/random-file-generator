@@ -1,30 +1,43 @@
+import argparse
 import sys
 
 from . import core
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="A tool that generate random files in target folder"
+    )
 
-    default_number = 10
+    parser.add_argument(
+        "path_name",
+        help="""The path to the target folder. 
+                    It will create automatically if the folder doesn't exist yet""",
+    )
 
-    if len(sys.argv) < 2:
-        raise ValueError("Enter the folder name and number of file to create")
-        sys.exit(1)
+    parser.add_argument(
+        "number_of_file",
+        type=int,
+        default=10,
+        nargs="?",
+        help="""
+                        Number of file to create. Default to 10""",
+    )
 
-    elif len(sys.argv) == 2:
-        core.create_random_file(path_name=sys.argv[1], number_of_file=default_number)
+    parser.add_argument(
+        "-d",
+        "--dry-run",
+        action="store_true",
+        help="""This will print a random
+                        files but it won't actually create the files""",
+    )
 
-    elif len(sys.argv) == 3:
-        core.create_random_file(path_name=sys.argv[1], number_of_file=int(sys.argv[2]))
+    args = parser.parse_args()
 
-    elif len(sys.argv) == 4:
-        if sys.argv[3] == "--dry-run":
-            core.create_random_file(
-                path_name=sys.argv[1], number_of_file=int(sys.argv[2]), dry_run=True
-            )
-        else:
-            raise ValueError(f"error: {sys.argv[3]} is invalid command")
-            sys.exit(1)
+    try:
+        core.create_random_file(args.path_name, args.number_of_file, args.dry_run)
+    except ValueError as error:
+        print(f"Error: {error}")
 
 
 if __name__ == "__main__":
