@@ -1,5 +1,4 @@
 import argparse
-import sys
 
 from . import core
 
@@ -11,8 +10,8 @@ def main():
 
     parser.add_argument(
         "path_name",
-        help="""The path to the target folder. 
-                    It will create automatically if the folder doesn't exist yet""",
+        help="""The path to the target folder. It will create automatically
+                if the folder doesn't exist yet""",
     )
 
     parser.add_argument(
@@ -20,8 +19,7 @@ def main():
         type=int,
         default=10,
         nargs="?",
-        help="""
-                        Number of file to create. Default to 10""",
+        help="Number of file to create. Default to 10",
     )
 
     parser.add_argument(
@@ -29,7 +27,7 @@ def main():
         "--dry-run",
         action="store_true",
         help="""This will print a random
-                        files but it won't actually create the files""",
+                files but it won't actually create the files""",
     )
 
     args = parser.parse_args()

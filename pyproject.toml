@@ -22,7 +22,7 @@ dependencies = []
 generate-random-file = "random_file_generator.__main__:main"
 
 [project.optional-dependencies]
-test = ["pytest", "ruff"]
+test = ["pytest", "pytest-mock", "ruff"]
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B"]

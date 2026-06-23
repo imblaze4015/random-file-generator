@@ -43,7 +43,7 @@ def create_random_file(
 
     if number_of_file < 0:
         raise ValueError("Number of files cannot be negative")
-    
+
     simulated_files = []
 
     target_directory = create_directory_path(path_name, dry_run=dry_run)
