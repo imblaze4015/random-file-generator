@@ -18,6 +18,9 @@ authors = [
 ]
 dependencies = []
 
+[project.scripts]
+generate-random-file = "random_file_generator.__main__:main"
+
 [project.optional-dependencies]
 test = ["pytest", "ruff"]
 
