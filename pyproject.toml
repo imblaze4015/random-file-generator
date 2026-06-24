@@ -10,7 +10,6 @@ name = "random_file_generator"
 version = "0.1.0"
 description = "A Python tool that generate random files in chosen directory."
 readme = "README.md"
-readme-content-type = "text/markdown"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
